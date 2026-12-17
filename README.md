@@ -20,10 +20,24 @@ Built with Laravel, PHP, and MySQL, the system is designed to operate locally wi
 - **Backup and Restore:** Support shop data backup and recovery.
 - **Offline-First Operation:** Perform routine sales and inventory operations on a local computer without internet access.
 
+## Screenshots
+
+### Dashboard
+![B-REST POS Dashboard](screenshots/dashboard.png)
+
+### New Sale
+![B-REST POS New Sale](screenshots/new-sale.png)
+
+### Inventory and Stock Management
+![B-REST POS Inventory](screenshots/inventory.png)
+
+### Sales History
+![B-REST POS Sales History](screenshots/sales-history.png)
+
 ## Technology Stack
 
 - Laravel 13
-- PHP
+- PHP 8.3 or later
 - MySQL
 - Blade Templates
 - HTML, CSS, and JavaScript
@@ -32,7 +46,7 @@ Built with Laravel, PHP, and MySQL, the system is designed to operate locally wi
 ## System Requirements
 
 - Windows, Linux, or macOS
-- PHP version compatible with the Laravel application
+- PHP 8.3 or later
 - Composer
 - MySQL
 - Node.js and npm
@@ -43,11 +57,9 @@ Built with Laravel, PHP, and MySQL, the system is designed to operate locally wi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/b-rest-pos.git
+git clone https://github.com/yakubuatake/b-rest-pos.git
 cd b-rest-pos
 ```
-
-Replace `YOUR-GITHUB-USERNAME` with your GitHub username.
 
 ### 2. Install PHP dependencies
 
@@ -64,11 +76,13 @@ npm run build
 
 ### 4. Configure environment
 
+Create your local environment file:
+
 ```bash
 cp .env.example .env
 ```
 
-On Windows PowerShell, you can also use:
+On Windows PowerShell, use:
 
 ```powershell
 Copy-Item .env.example .env
@@ -128,17 +142,10 @@ The application supports receipt generation for compatible thermal receipt print
 - Configure administrator and cashier accounts securely.
 - Back up shop records regularly.
 
-## Screenshots
-
-Screenshots of the application will be added here.
-
 ## Project Purpose
 
 B-REST POS was developed to provide a practical, locally operated point-of-sale and inventory management solution for retail and provision businesses.
 
 ## License
 
-This project is distributed under the MIT License. See the `LICENSE` file if one is included in the repository.
-
-# b-rest-pos
-Offline-First POS and Inventory Management System for Retail Businesses.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
