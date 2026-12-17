@@ -1,0 +1,77 @@
+
+# ==========================================
+# B-REST POS - PUBLIC GITHUB REPOSITORY
+# ==========================================
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+auth.json
+
+# Laravel application keys
+/storage/*.key
+
+# Logs
+*.log
+/storage/logs/*
+
+# Laravel cache, sessions and temporary files
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+
+# Database files and backups
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.db
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.backup
+/backups/
+/backup/
+
+# Private shop uploads and generated data
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/app/private/*
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Frontend build files
+/public/build
+/public/hot
+/public/storage
+
+# IDE and editor settings
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+/.cursor/
+/.codex/
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+_ide_helper.php
+
+# Development backup folders
+/resources/views-backup*/
+/resources/views/*backup*.blade.php
+/resources/views/dashboard-backup.blade.php
+/resources/views/dashboard-before-logout.blade.php
+/app/Http/Controllers/*-before-*.php
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Homestead.json
+Homestead.yaml
+
+# Temporary development files
+public/fonts-manifest.dev.json
