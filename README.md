@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # B-REST POS
 
 **Offline-First Point of Sale and Inventory Management System for Retail Businesses**
@@ -139,3 +140,7 @@ B-REST POS was developed to provide a practical, locally operated point-of-sale 
 ## License
 
 This project is distributed under the MIT License. See the `LICENSE` file if one is included in the repository.
+=======
+# b-rest-pos
+Offline-First POS and Inventory Management System for Retail Businesses.
+>>>>>>> 709f726084c75ca785cd1d18c2d5b2703734461e
