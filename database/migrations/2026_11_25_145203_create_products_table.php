@@ -22,7 +22,6 @@ $table->integer('stock_quantity')->default(0);
 $table->string('unit')->nullable();
 $table->string('image')->nullable();
 $table->timestamps();
-            
         });
     }
 
